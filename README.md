@@ -1,16 +1,21 @@
-## Hi there 👋
+# Gabriel Martinez
 
-<!--
-**Bielmarty/bielmarty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor full stack júnior, técnico em Desenvolvimento de Sistemas pela ETEC Poá. Fiz um ano e meio de estágio remoto na Audaxware, empresa de software dos EUA, trabalhando no XPlanner, um SaaS de planejamento, compra e logística de equipamentos.
 
-Here are some ideas to get you started:
+Busco uma vaga júnior, híbrida em São Paulo ou remota.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- **Front-end:** JavaScript, AngularJS, HTML e CSS
+- **Back-end:** C#, .NET Framework e ASP.NET
+- **Banco de dados:** SQL Server, SQL, Entity Framework e LINQ
+- **Ferramentas e métodos:** Git, Azure DevOps, testes unitários, Scrum e SQL Server Management Studio
+
+## TCC
+
+**AutoGear:** plataforma web para buscar e comparar autopeças entre fornecedores. Projeto em grupo de cinco pessoas na ETEC Poá, aprovado com nota máxima. Fiz a integração do front-end em JavaScript com o back-end.
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/gabriel-martinez-a06584337/)
+- [bielmarty07@gmail.com](mailto:bielmarty07@gmail.com)
